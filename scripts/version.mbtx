@@ -1,4 +1,4 @@
-///|
+----
 import {
   "moonbitlang/async",
   "moonbitlang/async/fs",
@@ -6,6 +6,7 @@ import {
   "moonbitlang/core/env",
   "moonbitlang/core/string",
 }
+----
 
 ///|
 /// Read a whole file as UTF-8.
